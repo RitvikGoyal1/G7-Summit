@@ -1,0 +1,1 @@
+# This is a Shopify storefornt for selling PC parts that ensures customers find compatible compentents that best suits their needs.
