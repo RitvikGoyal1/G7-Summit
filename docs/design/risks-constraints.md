@@ -1,4 +1,3 @@
-
 # Risks & Constraints
 
 ## Context
@@ -71,9 +70,3 @@ Throughout our previous labs and research, we have identified a few risks and ch
 - [ ] Test the complete flow from asking the AI for a recommendation to adding a product to the cart.
 - [ ] Assign owners and deadlines to our tasks on GitHub Projects.
 - [ ] Revisit our risks and constraints as we make more progress.
-
-## References
-
-- Lab 3 - Team Requirements Packet
-- Lab 4 - Development Method, Updated Team Contract and Status Check-in
-- Team G7 - Project Proposal
