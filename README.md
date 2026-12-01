@@ -1,14 +1,43 @@
-# This is a Shopify storefront for selling PC parts that ensures customers find compatible components that best suit their needs with the help of AI.
+# G7 Summit
 
-**Project Docs**
+**AI PC Parts Shop**
 
-- **Wiki**
-  - [Wiki Home](https://github.com/RitvikGoyal1/G7-Summit/wiki)
-  - [Design (Wiki)](https://github.com/RitvikGoyal1/G7-Summit/wiki/Design)
-  - Proposal (Wiki): planned for Week 6
+DIGT 1161 | York University
 
-- **In-Repo Drafts (reviewed via PRs)**
-  - [Design: User Stories & Acceptance](docs/design/user-stories.md)
-  - [Design: Architecture & Components](docs/design/architecture.md)
-  - [Design: Data & Content](docs/design/data-content.md)
-  - [Design: Risks & Constraints](docs/design/risks-constraints.md)
+We are building a Shopify store to help beginner and returning PC builders choose parts that suit their budget, needs and existing hardware. Our planned AI assistant will explain recommendations in plain language and help users check compatibility before adding a product to their cart.
+
+## Project Scope
+
+Our MVP focuses on one component category, covering the flow from understanding a user's needs to recommending a product and adding it to the cart.
+
+Broader plans include product comparisons, saved PC setups and recommendations for upgrades.
+
+## Project Docs
+
+### Wiki
+
+- [Wiki Home](https://github.com/RitvikGoyal1/G7-Summit/wiki)
+- [Design](https://github.com/RitvikGoyal1/G7-Summit/wiki/Design)
+- Proposal: planned for Week 6
+
+### In-Repo Drafts
+
+Design documents are reviewed through pull requests before being published to the Wiki.
+
+| Document | Covers |
+| --- | --- |
+| [User Stories & Acceptance](docs/design/user-stories.md) | User needs and acceptance criteria |
+| [Architecture & Components](docs/design/architecture.md) | Main components and how they work together |
+| [Data & Content](docs/design/data-content.md) | Product data and user-facing content |
+| [Risks & Constraints](docs/design/risks-constraints.md) | Project risks, possible mitigations and limits |
+
+## Team
+
+| Member | Roles |
+| --- | --- |
+| Tashrif Mahmud | QA, Development |
+| Ritvik Goyal | Development, Backend |
+| Jeffery Wang | QA, Development, Frontend |
+| Zachary Bennett | Generalist, Development |
+
+We use Kanban and GitHub Projects to track our work. Changes are made on separate branches and reviewed through pull requests.
