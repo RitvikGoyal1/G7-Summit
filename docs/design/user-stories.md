@@ -4,6 +4,12 @@
 
 Our Shopify storefront helps shoppers find PC parts that fit their needs, budget, and existing hardware. These stories cover getting a gaming build recommendation, checking an upgrade, comparing products, understanding recommendations and trends, and adding a recommended item to the cart.
 
+## Scope
+
+**MVP:** Stories 2, 3, 4 (criterion 1), and 5 within one PC part category. A shopper can share their needs and setup, check compatibility, compare options, get an explained recommendation, and add it to the cart.
+
+**Longer-term:** Full build recommendations (story 1), trending labels (story 4, criterion 2), saved setup profiles, and support for more part categories.
+
 ## 1. Get a gaming PC build within my budget
 
 **Story:** As a first-time PC builder, I want a build recommendation based on my budget and the games I play so that I can enjoy those games at the highest practical settings without overspending.
@@ -38,3 +44,10 @@ Our Shopify storefront helps shoppers find PC parts that fit their needs, budget
 
 1. **Given** the AI assistant has recommended a specific product, **when** I confirm that I want it added to my cart, **then** the assistant adds the exact product without requiring me to leave the chat.
 2. **Given** I confirmed the product should be added, **when** the cart update succeeds, **then** the assistant displays a confirmation that names the product.
+
+## Next Steps
+
+- Pick the part category for the MVP.
+- Create sample product and compatibility data for that category.
+- Turn the MVP stories into issues on our GitHub Project board.
+- Design the chat, comparison, and compatibility screens in Figma.
