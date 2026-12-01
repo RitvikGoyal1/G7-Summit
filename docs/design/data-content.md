@@ -31,12 +31,12 @@ This section covers the data our PC parts shop stores and uses, and the content 
 - We collect only what a feature needs (budget, use case, current parts).
 
 ## Decisions (if any)
-- Use Shopify as the source of truth for products, prices, stock and checkout — <owner>, Nov 30, 2026
-- Keep component specs and compatibility rules in our own structured data (not only in product descriptions), so the checker and the AI use the same facts — <owner>, Nov 30, 2026
-- Write all user-facing explanations at a beginner reading level and avoid marketing names unless we explain them — <owner>, Nov 30, 2026
+- Use Shopify as the source of truth for products, prices, stock and checkout — Zachary Bennett, Nov 30, 2026
+- Keep component specs and compatibility rules in our own structured data (not only in product descriptions), so the checker and the AI use the same facts — Zachary Bennett, Nov 30, 2026
+- Write all user-facing explanations at a beginner reading level and avoid marketing names unless we explain them — Zachary Bennett, Nov 30, 2026
 
 ## Next Steps
-- [ ] List the spec fields needed for each part category (CPU, motherboard, RAM, GPU, PSU, case, storage, cooler) (<owner>, <due date>)
-- [ ] Write the first compatibility rules: socket, RAM type, PSU wattage, GPU fits case (<owner>, <due date>)
-- [ ] Draft 15–20 glossary entries from the peer test confusion points (<owner>, <due date>)
-- [ ] Put together one $1500 CAD gaming preset build and check that it is compatible (<owner>, <due date>)
+- [ ] List the spec fields needed for each part category (CPU, motherboard, RAM, GPU, PSU, case, storage, cooler) (Zachary Bennett, Dec 7, 2026)
+- [ ] Write the first compatibility rules: socket, RAM type, PSU wattage, GPU fits case (Zachary Bennett, Dec 14, 2026)
+- [ ] Draft 15–20 glossary entries from the peer test confusion points (Zachary Bennett, Dec 14, 2026)
+- [ ] Put together one $1500 CAD gaming preset build and check that it is compatible (Zachary Bennett, Dec 14, 2026)
